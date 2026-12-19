@@ -7,7 +7,7 @@ Priority: optional
 Installed-Size: 548437
 Filename: kuala_1.1.0_kindlehf.ipk
 Size: 548566
-SHA256sum: 2ccc8cc0ca1f5e4073164b966d00cecf4f9172d5a8ed0f286155fb7744baab58
+SHA256sum: 48bd064796eabb500a7e87b7e9f8bea62de33649249ff1187d159efb86a9d57f
 Description: KUALA - Homebrew Launcher for Kindle, based on the legacy KUAL.
 
 Package: gargoyle
@@ -19,7 +19,7 @@ Priority: optional
 Installed-Size: 6044913
 Filename: gargoyle_1.0.0_kindlehf.ipk
 Size: 6035516
-SHA256sum: 1f61d010916d703bc8e9242b8258b64d53fc317db7b8aa0662ef7005c0cc8feb
+SHA256sum: 67e77b57be3ee89fa7627aa079736f980774bb2255948c9d5482f1285a25a96d
 Description: Gargoyle - IF Reader Compiled for Kindle.
 
 Package: kinamp
@@ -30,8 +30,8 @@ Section: homebrew
 Priority: optional
 Installed-Size: 4170096
 Filename: kinamp_3.0.0_kindlehf.ipk
-Size: 4158796
-SHA256sum: 72d405a0a1c626c72fbefc9d3f72cff615cbb1f58e0a1ab0505bd84adb9acea8
+Size: 4158798
+SHA256sum: 6b5ea42a685ee6b7d67f7fe32a43aa65b0132c9ee411509523d2a1d4289b5db3
 Description: KinAMP - Music and Internet Radio Player for Jailbroken Kindles, with a Native Player and a KOReader Plugin.
 
 Package: larkplayer
@@ -43,7 +43,7 @@ Priority: optional
 Installed-Size: 2622978
 Filename: larkplayer_2.9.0_kindlehf.ipk
 Size: 2603523
-SHA256sum: 6b40c88e8b7fcac4140fd06cb128a7bdbb2b5a3941d76f4412388ba2bb9fdd8c
+SHA256sum: 5bece0aae9d96399cb8fb4ec6bf487de6b2270ed7770af486a76f689d4cc5915
 Description: LARK - LARK - Libre Audiobook Reader: an M4B/MP3 Audiobook Player for Jailbroken Kindles, with Chapters, Bookmarks and Listening History.
 
 Package: ranki
@@ -55,7 +55,7 @@ Priority: optional
 Installed-Size: 10935045
 Filename: ranki_0.2.0_kindlehf.ipk
 Size: 10884592
-SHA256sum: 259b7fcaab47c8e68f65db4f0c8c1be235ed14370e78c824c6adf976e781d7f5
+SHA256sum: 5f4d80f293e6f0cc6097c738cf398b9486dc059a7f16f75723667ea408bd1528
 Description: RAnki - Anki Reviewer for Kindle
 
 Package: koreader
@@ -67,7 +67,7 @@ Priority: optional
 Installed-Size: 41336804
 Filename: koreader_2026.7.2_kindlehf.ipk
 Size: 41213571
-SHA256sum: e218431a56d7b06643d787aad2aa9a91b0cde2f390708c7cb77843684d2e6fe4
+SHA256sum: 98939281313f9adc858466c08704eb0dbf52be10b76100331946c586d6b4f35f
 Description: KOReader - An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices
 
 Package: kpm
@@ -79,7 +79,7 @@ Priority: optional
 Installed-Size: 7214491
 Filename: kpm_0.2.4_kindlehf.ipk
 Size: 7173999
-SHA256sum: 4e516c49605712d553887a5cfe2ca79291ad28aab5cb4e3109401e3fd13b5e90
+SHA256sum: 7eb60a23bb6204963b1360865c93becdef4d403797c84d4fec6e4626249533c9
 Description: KPM - The Kindle Package Manager allows you to install and uninstall apps and programs easily on your Kindle
 
 Package: kompanion
@@ -90,8 +90,8 @@ Section: homebrew
 Priority: optional
 Installed-Size: 2761443
 Filename: kompanion_0.2.0_kindlehf.ipk
-Size: 2754900
-SHA256sum: 10138b746c0f766b730cb51fe7a434ff1b7d7b9a33f0429096bd2e445a69a433
+Size: 2754906
+SHA256sum: f8fb83e5e52e26469fe39682150354154cc1edbd147a9ca63867379617e3f4c9
 Description: KOmpanion - This package allows the kindle UI to index epub files and open them in KOReader
 
 Package: kterm
@@ -103,7 +103,7 @@ Priority: optional
 Installed-Size: 387869
 Filename: kterm_2.6.0_kindlehf.ipk
 Size: 383815
-SHA256sum: f605c5a059ae83ae9a0446ca56eeb8499e3ee69aa06c786945080efca8c7ece7
+SHA256sum: 5d742a2a42dee03dc57ab84dcf58978824a4dc07b106d5f7c1663f886a549710
 Description: kTerm - GTK+ Terminal Emulator for Kindle
 
 Package: jobman
@@ -114,7 +114,7 @@ Section: homebrew
 Priority: optional
 Installed-Size: 6864220
 Filename: jobman_1.3.1_kindlehf.ipk
-Size: 6850951
-SHA256sum: b84e52595c8ac4b681f5468a6b0e048587df52bf80b81975b7bc2c8b192f9f4c
+Size: 6850952
+SHA256sum: 73c0a7b4ec3649b74f4d91a86dd9da8c28232089484208df739885da07664200
 Description: Jobman - Kindle jailbreak manager
 
