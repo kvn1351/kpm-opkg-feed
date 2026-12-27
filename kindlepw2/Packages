@@ -7,7 +7,7 @@ Priority: optional
 Installed-Size: 4170096
 Filename: kinamp_3.0.0_kindlepw2.ipk
 Size: 4158797
-SHA256sum: 6d47381cc04f987a0f3f3f83aad2814555bc3be675bbf60f0c36ade738d30db1
+SHA256sum: bbae12bc2c02983e2f805a1a27d1ba99149c4400e32b2992e4592f043e299e1f
 Description: KinAMP - Music and Internet Radio Player for Jailbroken Kindles, with a Native Player and a KOReader Plugin.
 
 Package: larkplayer
@@ -19,7 +19,7 @@ Priority: optional
 Installed-Size: 2622978
 Filename: larkplayer_2.9.0_kindlepw2.ipk
 Size: 2603527
-SHA256sum: d56c96bb47d9a1d598491e689a15dfa3e59908ce39e91648b1e658ee5fdf6eab
+SHA256sum: 55571ab3316a106dd12917150e6fd60f9db0f1a3375881cb20611ed43440cb2d
 Description: LARK - LARK - Libre Audiobook Reader: an M4B/MP3 Audiobook Player for Jailbroken Kindles, with Chapters, Bookmarks and Listening History.
 
 Package: ranki
@@ -31,7 +31,7 @@ Priority: optional
 Installed-Size: 11227323
 Filename: ranki_0.2.0_kindlepw2.ipk
 Size: 11174374
-SHA256sum: 9280248a5617f659f54d2d260dc0a58723a043fc65f7322ded75a109399c3286
+SHA256sum: c8363151f6f4c85fb9bef846497b25c29be0b26ebb683df0fe5641c7a0baec91
 Description: RAnki - Anki Reviewer for Kindle
 
 Package: koreader
@@ -43,7 +43,7 @@ Priority: optional
 Installed-Size: 41340083
 Filename: koreader_2026.7.2_kindlepw2.ipk
 Size: 41216516
-SHA256sum: 7e30ea58a14c24854e37c64e43e22c01dca2b74af3cee779f33b56550ed7a093
+SHA256sum: daab3a10533fe9c54c12714b88c3f25d2458982c625de2e71f3bd79a4ed71946
 Description: KOReader - An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices
 
 Package: kpm
@@ -55,7 +55,7 @@ Priority: optional
 Installed-Size: 7214491
 Filename: kpm_0.2.4_kindlepw2.ipk
 Size: 7174000
-SHA256sum: f615b9f82fe69d5216ec694603871059964a574fc3c8cc1f6609458e325394eb
+SHA256sum: 80ec4c56c3c98d128a2b8c9fa01bc81a0dbdb98e696c5fea6501157ac5ad35f6
 Description: KPM - The Kindle Package Manager allows you to install and uninstall apps and programs easily on your Kindle
 
 Package: kompanion
@@ -66,8 +66,8 @@ Section: homebrew
 Priority: optional
 Installed-Size: 2761443
 Filename: kompanion_0.2.0_kindlepw2.ipk
-Size: 2754904
-SHA256sum: 9e93b25b6a246b77b740d336cebd3b14c538dd2ed5872a3087749679be9aa179
+Size: 2754903
+SHA256sum: 5236718d435dff7334e01427db3c90c1fb45fe831d2a29c24f4b1d62f33c9abc
 Description: KOmpanion - This package allows the kindle UI to index epub files and open them in KOReader
 
 Package: kterm
@@ -79,6 +79,6 @@ Priority: optional
 Installed-Size: 392908
 Filename: kterm_2.6.0_kindlepw2.ipk
 Size: 387910
-SHA256sum: 88481732bd5c43c2ea220765b1898b817e477a06567e3311037570f2438a6f83
+SHA256sum: 2863047afa8e1ba7df8ee96d6877155df94f6a70cbc33dc8ba6a7e90ea9063e0
 Description: kTerm - GTK+ Terminal Emulator for Kindle
 
